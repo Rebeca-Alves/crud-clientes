@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Registro</title>
+</head>
+<body>
+    <form id="formCliente">
+        <h1>Registro de Clientes</h1>
+
+        <section class="nome">
+            <label>Nombre</label>
+            <input type="text" placeholder="nombre" id="nome" required>
+            <br>
+        </section>
+
+        <section class="idade">
+            <label>Años</label>
+            <input type="number" placeholder="años" id="idade" required>
+            <br>
+        </section>
+
+        <button type="submit" id="btnSalvar">Registrar</button>
+    </form>
+
+    <div>
+        <h2>Listando os Clientes</h2>
+        <ul id="listaClientes"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
